@@ -1,0 +1,21 @@
+[project]
+allow_origins = ["*"]
+
+[features.spontaneous_file_upload]
+enabled = true
+accept = ["image/*"]
+max_files = 20
+max_size_mb = 20
+
+[features.audio]
+enabled = true
+sample_rate = 24000
+
+[UI]
+name = "Detective"
+default_theme = "dark"
+custom_css = "/public/war_room.css"
+custom_js = "/public/war_room.js"
+
+[meta]
+generated_by = "2.12.0"
